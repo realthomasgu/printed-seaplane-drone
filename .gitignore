@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Slicer temporary files
+*.gcode.tmp
+
+# ArduPilot logs (large; keep them locally)
+*.bin
+logs/
+
+# Editor
+.vscode/
+.idea/
